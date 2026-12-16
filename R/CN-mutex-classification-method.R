@@ -574,7 +574,7 @@ classDT2Matrix <- function(dt, samp_col, component_col) {
 get_matrix_mutex_sv <- function(dt) {
   dt$segLen <- (dt$end - dt$start + 1) / 1e6 # Scale to Mb
   dt$.LOHstatus <- ifelse(dt$loh, "LOH", "het")
-  dt$.LOHstatus[dt$CN == 0] <- "homdel"
+  dt$.LOHstatus[dt$segVal == 0] <- "homdel"
 
   Map_CN40 <- data.table::fread(
     system.file(

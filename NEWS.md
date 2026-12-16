@@ -1,3 +1,9 @@
+# sigminer 2.4.1
+
+- Fixed CN48 homozygous-deletion counts in the Steele method: `get_matrix_mutex_sv()`
+  now uses `segVal` instead of a nonexistent `CN` column to identify zero-copy segments,
+  so `0:homdel:*` channels are populated correctly (issue #486).
+
 # sigminer 2.4.0
 
 - `sig_extract()`, `sig_estimate()` and `bp_extract_signatures()` gained a `backend = c("R", "rust")`
