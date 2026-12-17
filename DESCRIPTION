@@ -25,9 +25,13 @@ Description: Genomic alterations including single nucleotide substitution,
     (2022) <DOI:10.1038/s41586-022-04738-6>).  This package helps users to
     extract, analyze and visualize signatures from genomic alteration
     records, thus providing new insight into cancer study.
+    The optional package 'BSgenome' is available from Bioconductor at
+    <https://bioconductor.org/install/> and can be installed with
+    BiocManager::install("BSgenome").
 License: MIT + file LICENSE
 URL: https://github.com/ShixiangWang/sigminer, https://shixiangwang.github.io/sigminer/, https://shixiangwang.github.io/sigminer-book/
 BugReports: https://github.com/ShixiangWang/sigminer/issues
+Additional_repositories: https://bioconductor.org/packages/release/bioc
 Depends: 
     R (>= 3.5)
 Imports: 
