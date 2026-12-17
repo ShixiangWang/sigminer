@@ -15,7 +15,7 @@ NOTEs on Debian / 1 NOTE on Windows. Those fixes are retained in 2.4.1:
    the leading `sigminer (unreleased)` section title carried no version
    number, so CRAN's NEWS parser could not extract version info from it.
    The empty section was removed; `NEWS.md` now opens with
-   `sigminer 2.4.0`, the same format as all previously accepted releases.
+   `sigminer 2.4.1`, following the versioned format used by accepted releases.
 
 2. **Example runtime NOTE** (`bp_select_k` example took ~8s, above the
    5s threshold): the example now passes an explicit reduced survey
