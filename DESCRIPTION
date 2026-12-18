@@ -31,7 +31,6 @@ Description: Genomic alterations including single nucleotide substitution,
 License: MIT + file LICENSE
 URL: https://github.com/ShixiangWang/sigminer, https://shixiangwang.github.io/sigminer/, https://shixiangwang.github.io/sigminer-book/
 BugReports: https://github.com/ShixiangWang/sigminer/issues
-Additional_repositories: https://bioconductor.org/packages/release/bioc
 Depends: 
     R (>= 3.5)
 Imports: 
