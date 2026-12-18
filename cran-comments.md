@@ -5,8 +5,9 @@ This is a resubmission of sigminer 2.4.1 following manual review of the
 
 The optional `BSgenome` package is provided by Bioconductor, not CRAN.
 Its source and installation instructions are now declared in the
-`Description` field of `DESCRIPTION`, and the Bioconductor software
-repository is listed in `Additional_repositories`.
+`Description` field of `DESCRIPTION`. The unneeded
+`Additional_repositories` field was omitted following CRAN review, and
+sigminer 2.4.1 was accepted by CRAN on 2026-12-17.
 
 The previous 2.4.0 submission (2026-10-20) was auto-rejected with 2
 NOTEs on Debian / 1 NOTE on Windows. Those fixes are retained in 2.4.1:
